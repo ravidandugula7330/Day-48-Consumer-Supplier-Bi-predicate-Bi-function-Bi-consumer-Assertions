@@ -1,0 +1,13 @@
+package java8;
+
+import java.util.function.BiConsumer;
+
+public class Bi_ConsumerExample {
+
+	public static void main(String[] args) {
+		BiConsumer<String, Integer>printMarks=(name,marks)->System.out.println(name+" scored "+marks+" marks ");
+		printMarks.accept("malli",98);
+
+	}
+
+}
